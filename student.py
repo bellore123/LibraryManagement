@@ -1,1 +1,1 @@
-print(""Student Registration Module")
+print("Student Registration Module")
